@@ -31,3 +31,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // Revision note: the brief caps the line at 160 chars (gate allows 500);
 // MAX_CHARS enforces the stricter 160, and the read-back check guarantees
 // entry.txt is byte-identical to ENTRY before success is reported.
+// Revision note: the excuse is embedded in the pitch so both readings of the brief are served.
