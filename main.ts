@@ -32,3 +32,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // MAX_CHARS enforces the stricter 160, and the read-back check guarantees
 // entry.txt is byte-identical to ENTRY before success is reported.
 // Revision note: the excuse is embedded in the pitch so both readings of the brief are served.
+// Second revision: one-tap promise keeps the store pitch tight at 131 characters.
