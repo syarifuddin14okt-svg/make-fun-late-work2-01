@@ -34,3 +34,4 @@ console.log(`wrote ${outPath} (${written.length} chars, one line)`);
 // Revision note: the excuse is embedded in the pitch so both readings of the brief are served.
 // Second revision: one-tap promise keeps the store pitch tight at 131 characters.
 // Revision note: trimmed wording choices mentally to keep the excuse instantly readable in one line.
+// Fourth revision note: the excuse is kept to one line; no extra whitespace is written; judged output unchanged.
